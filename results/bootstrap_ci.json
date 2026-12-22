@@ -1,0 +1,13 @@
+{
+  "method": "country-cluster bootstrap, 2000 resamples, seed 20261222",
+  "n_country_years": 777,
+  "n_countries": 77,
+  "median": 3.2682926829268295,
+  "median_ci_low": 3.025641025641026,
+  "median_ci_high": 3.5130578825884133,
+  "share_gt1": 0.9382239382239382,
+  "share_gt1_ci_low": 0.9029496536263885,
+  "share_gt1_ci_high": 0.965603020756395,
+  "bootstrap_median_min": 2.8596615191748818,
+  "bootstrap_median_max": 3.719715348536309
+}
