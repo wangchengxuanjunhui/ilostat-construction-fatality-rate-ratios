@@ -1,0 +1,400 @@
+{
+  "source_file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\cluster\\paper-radar\\_cache\\INJ_FATL_ECO_RT_A.csv",
+  "rows_total": 37587,
+  "rows_nonnull_obs": 37557,
+  "year_min": 1969,
+  "year_max": 2025,
+  "countries_total": 135,
+  "indicator": "Fatal occupational injuries per 100'000 workers by economic activity",
+  "system_coverage": {
+    "Aggregate": {
+      "rows": 9135,
+      "countries": 125,
+      "year_min": 1969,
+      "year_max": 2025,
+      "industries": 8
+    },
+    "Broad sector": {
+      "rows": 2746,
+      "countries": 96,
+      "year_min": 1971,
+      "year_max": 2025,
+      "industries": 4
+    },
+    "ISIC-Rev.2": {
+      "rows": 7522,
+      "countries": 97,
+      "year_min": 1969,
+      "year_max": 2008,
+      "industries": 11
+    },
+    "ISIC-Rev.3.1": {
+      "rows": 7585,
+      "countries": 77,
+      "year_min": 1970,
+      "year_max": 2023,
+      "industries": 19
+    },
+    "ISIC-Rev.4": {
+      "rows": 10569,
+      "countries": 92,
+      "year_min": 1998,
+      "year_max": 2025,
+      "industries": 23
+    }
+  },
+  "dup_keys_same_system_ind": 0,
+  "dup_max_rows_per_key": 1,
+  "matched_by_system": {
+    "Aggregate": {
+      "Construction": {
+        "loose_cy": 1883,
+        "loose_countries": 94,
+        "loose_year_range": [
+          1969,
+          2025
+        ],
+        "strict_cy": 1883,
+        "strict_countries": 94,
+        "strictest_cy": 1883,
+        "strictest_countries": 94,
+        "strict_2015plus_cy": 532,
+        "loose_2015plus_cy": 532
+      },
+      "Agriculture": {
+        "loose_cy": 1508,
+        "loose_countries": 84,
+        "loose_year_range": [
+          1971,
+          2025
+        ],
+        "strict_cy": 1508,
+        "strict_countries": 84,
+        "strictest_cy": 1508,
+        "strictest_countries": 84,
+        "strict_2015plus_cy": 446,
+        "loose_2015plus_cy": 446
+      },
+      "Manufacturing": {
+        "loose_cy": 1839,
+        "loose_countries": 95,
+        "loose_year_range": [
+          1969,
+          2025
+        ],
+        "strict_cy": 1839,
+        "strict_countries": 95,
+        "strictest_cy": 1839,
+        "strictest_countries": 95,
+        "strict_2015plus_cy": 513,
+        "loose_2015plus_cy": 513
+      },
+      "Mining_and_quarrying": {
+        "loose_cy": 460,
+        "loose_countries": 62,
+        "loose_year_range": [
+          2003,
+          2025
+        ],
+        "strict_cy": 460,
+        "strict_countries": 62,
+        "strictest_cy": 460,
+        "strictest_countries": 62,
+        "strict_2015plus_cy": 306,
+        "loose_2015plus_cy": 306
+      }
+    },
+    "Broad sector": {
+      "Construction": {
+        "loose_cy": 0,
+        "loose_countries": 0,
+        "loose_year_range": null,
+        "strict_cy": 0,
+        "strict_countries": 0,
+        "strictest_cy": 0,
+        "strictest_countries": 0,
+        "strict_2015plus_cy": 0,
+        "loose_2015plus_cy": 0
+      },
+      "Agriculture": {
+        "loose_cy": 1108,
+        "loose_countries": 70,
+        "loose_year_range": [
+          1985,
+          2025
+        ],
+        "strict_cy": 1108,
+        "strict_countries": 70,
+        "strictest_cy": 1108,
+        "strictest_countries": 70,
+        "strict_2015plus_cy": 442,
+        "loose_2015plus_cy": 442
+      },
+      "Manufacturing": {
+        "loose_cy": 0,
+        "loose_countries": 0,
+        "loose_year_range": null,
+        "strict_cy": 0,
+        "strict_countries": 0,
+        "strictest_cy": 0,
+        "strictest_countries": 0,
+        "strict_2015plus_cy": 0,
+        "loose_2015plus_cy": 0
+      },
+      "Mining_and_quarrying": {
+        "loose_cy": 0,
+        "loose_countries": 0,
+        "loose_year_range": null,
+        "strict_cy": 0,
+        "strict_countries": 0,
+        "strictest_cy": 0,
+        "strictest_countries": 0,
+        "strict_2015plus_cy": 0,
+        "loose_2015plus_cy": 0
+      }
+    },
+    "ISIC-Rev.2": {
+      "Construction": {
+        "loose_cy": 742,
+        "loose_countries": 66,
+        "loose_year_range": [
+          1969,
+          2008
+        ],
+        "strict_cy": 742,
+        "strict_countries": 66,
+        "strictest_cy": 742,
+        "strictest_countries": 66,
+        "strict_2015plus_cy": 0,
+        "loose_2015plus_cy": 0
+      },
+      "Agriculture": {
+        "loose_cy": 533,
+        "loose_countries": 56,
+        "loose_year_range": [
+          1971,
+          2007
+        ],
+        "strict_cy": 533,
+        "strict_countries": 56,
+        "strictest_cy": 533,
+        "strictest_countries": 56,
+        "strict_2015plus_cy": 0,
+        "loose_2015plus_cy": 0
+      },
+      "Manufacturing": {
+        "loose_cy": 745,
+        "loose_countries": 66,
+        "loose_year_range": [
+          1969,
+          2008
+        ],
+        "strict_cy": 745,
+        "strict_countries": 66,
+        "strictest_cy": 745,
+        "strictest_countries": 66,
+        "strict_2015plus_cy": 0,
+        "loose_2015plus_cy": 0
+      },
+      "Mining_and_quarrying": {
+        "loose_cy": 486,
+        "loose_countries": 52,
+        "loose_year_range": [
+          1971,
+          2007
+        ],
+        "strict_cy": 486,
+        "strict_countries": 52,
+        "strictest_cy": 486,
+        "strictest_countries": 52,
+        "strict_2015plus_cy": 0,
+        "loose_2015plus_cy": 0
+      }
+    },
+    "ISIC-Rev.3.1": {
+      "Construction": {
+        "loose_cy": 603,
+        "loose_countries": 56,
+        "loose_year_range": [
+          1985,
+          2023
+        ],
+        "strict_cy": 603,
+        "strict_countries": 56,
+        "strictest_cy": 603,
+        "strictest_countries": 56,
+        "strict_2015plus_cy": 20,
+        "loose_2015plus_cy": 20
+      },
+      "Agriculture": {
+        "loose_cy": 532,
+        "loose_countries": 54,
+        "loose_year_range": [
+          1985,
+          2023
+        ],
+        "strict_cy": 532,
+        "strict_countries": 54,
+        "strictest_cy": 532,
+        "strictest_countries": 54,
+        "strict_2015plus_cy": 18,
+        "loose_2015plus_cy": 18
+      },
+      "Manufacturing": {
+        "loose_cy": 589,
+        "loose_countries": 58,
+        "loose_year_range": [
+          1985,
+          2023
+        ],
+        "strict_cy": 589,
+        "strict_countries": 58,
+        "strictest_cy": 589,
+        "strictest_countries": 58,
+        "strict_2015plus_cy": 20,
+        "loose_2015plus_cy": 20
+      },
+      "Mining_and_quarrying": {
+        "loose_cy": 437,
+        "loose_countries": 54,
+        "loose_year_range": [
+          1985,
+          2023
+        ],
+        "strict_cy": 437,
+        "strict_countries": 54,
+        "strictest_cy": 437,
+        "strictest_countries": 54,
+        "strict_2015plus_cy": 15,
+        "loose_2015plus_cy": 15
+      }
+    },
+    "ISIC-Rev.4": {
+      "Construction": {
+        "loose_cy": 788,
+        "loose_countries": 79,
+        "loose_year_range": [
+          1998,
+          2025
+        ],
+        "strict_cy": 788,
+        "strict_countries": 79,
+        "strictest_cy": 788,
+        "strictest_countries": 79,
+        "strict_2015plus_cy": 516,
+        "loose_2015plus_cy": 516
+      },
+      "Agriculture": {
+        "loose_cy": 670,
+        "loose_countries": 72,
+        "loose_year_range": [
+          2000,
+          2025
+        ],
+        "strict_cy": 670,
+        "strict_countries": 72,
+        "strictest_cy": 670,
+        "strictest_countries": 72,
+        "strict_2015plus_cy": 437,
+        "loose_2015plus_cy": 437
+      },
+      "Manufacturing": {
+        "loose_cy": 757,
+        "loose_countries": 77,
+        "loose_year_range": [
+          1998,
+          2025
+        ],
+        "strict_cy": 757,
+        "strict_countries": 77,
+        "strictest_cy": 757,
+        "strictest_countries": 77,
+        "strict_2015plus_cy": 499,
+        "loose_2015plus_cy": 499
+      },
+      "Mining_and_quarrying": {
+        "loose_cy": 480,
+        "loose_countries": 71,
+        "loose_year_range": [
+          2000,
+          2025
+        ],
+        "strict_cy": 480,
+        "strict_countries": 71,
+        "strictest_cy": 480,
+        "strictest_countries": 71,
+        "strict_2015plus_cy": 313,
+        "loose_2015plus_cy": 313
+      }
+    }
+  },
+  "pooled_loose": {
+    "Construction": {
+      "cy": 2172,
+      "countries": 105,
+      "cy_2015plus": 544
+    },
+    "Agriculture": {
+      "cy": 1761,
+      "countries": 95,
+      "cy_2015plus": 463
+    },
+    "Manufacturing": {
+      "cy": 2129,
+      "countries": 108,
+      "cy_2015plus": 527
+    },
+    "Mining_and_quarrying": {
+      "cy": 1440,
+      "countries": 98,
+      "cy_2015plus": 336
+    }
+  },
+  "ratio_desc_rev4": {
+    "n_country_years": 777,
+    "n_countries": 77,
+    "median": 3.2682926829268295,
+    "q1": 2.3749999999999996,
+    "q3": 4.258491398323776,
+    "min": 0.0,
+    "max": 42.58163265306122,
+    "share_gt1": 0.9382239382239382
+  },
+  "ratio_extremes_top5": [
+    {
+      "ref_area.label": "Sri Lanka",
+      "time": 2019,
+      "rate_total": 0.98,
+      "rate_con": 41.73,
+      "ratio": 42.58163265306122
+    },
+    {
+      "ref_area.label": "Guatemala",
+      "time": 2022,
+      "rate_total": 0.14,
+      "rate_con": 5.29,
+      "ratio": 37.785714285714285
+    },
+    {
+      "ref_area.label": "Sri Lanka",
+      "time": 2021,
+      "rate_total": 0.76,
+      "rate_con": 20.87,
+      "ratio": 27.460526315789476
+    },
+    {
+      "ref_area.label": "Sri Lanka",
+      "time": 2020,
+      "rate_total": 0.8,
+      "rate_con": 21.8,
+      "ratio": 27.25
+    },
+    {
+      "ref_area.label": "Sri Lanka",
+      "time": 2023,
+      "rate_total": 0.61,
+      "rate_con": 13.04,
+      "ratio": 21.37704918032787
+    }
+  ]
+}
