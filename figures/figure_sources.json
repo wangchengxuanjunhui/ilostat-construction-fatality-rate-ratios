@@ -1,0 +1,148 @@
+{
+  "Figure1": {
+    "source": "results.json; industry_panel_isic4_construction.csv",
+    "values": {
+      "total_rows": 851,
+      "total_countries": 89,
+      "con_rows": 790,
+      "con_countries": 80,
+      "pairs": 788,
+      "pair_countries": 79,
+      "ratio_valid": 777,
+      "ratio_countries": 77,
+      "total_zero": 11,
+      "total_zero_countries": 4,
+      "con_zero": 5,
+      "ratio_gt10": 23,
+      "ratio_gt10_countries": 10,
+      "total_lt1": 87,
+      "total_lt1_countries": 20
+    }
+  },
+  "Figure2": {
+    "source": "industry_panel_isic4_construction.csv; results.json",
+    "n_ratio_valid": 777,
+    "n_positive": 772,
+    "n_positive_excl_gt10": 749,
+    "primary_median": 3.2682926829268295
+  },
+  "Figure3": {
+    "source": "results.json (isic4_construction; other_industries_isic4)",
+    "rows": [
+      {
+        "label": "Primary (777 / 77 countries)",
+        "median": 3.2682926829268295,
+        "q1": 2.3749999999999996,
+        "q3": 4.258491398323776
+      },
+      {
+        "label": "Excl ratio > 10 (754)",
+        "median": 3.2169905830494896,
+        "q1": 2.336084844893332,
+        "q3": 4.127179598953792
+      },
+      {
+        "label": "Excl total < 1 (690)",
+        "median": 3.238570150144178,
+        "q1": 2.3668145654834762,
+        "q3": 4.194655735857562
+      },
+      {
+        "label": "Excl both (766)",
+        "median": 3.244469026548673,
+        "q1": 2.3668145654834762,
+        "q3": 4.194655735857562
+      },
+      {
+        "label": "Excl construction = 0 (772)",
+        "median": 3.2712698412698415,
+        "q1": 2.4099369085173503,
+        "q3": 4.265421362077413
+      },
+      {
+        "label": "Reported coverage only (698)",
+        "median": 3.3364583333333337,
+        "q1": 2.4815325130308468,
+        "q3": 4.376175036182566
+      },
+      {
+        "label": "2015–2025 only (514)",
+        "median": 3.320926260799679,
+        "q1": 2.3267040552200173,
+        "q3": 4.476798698813624
+      },
+      {
+        "label": "Coverage: Reported (698)",
+        "median": 3.3364583333333337,
+        "q1": 2.4815325130308468,
+        "q3": 4.376175036182566
+      },
+      {
+        "label": "Coverage: Compensated (32)",
+        "median": 3.00144096807579,
+        "q1": 2.4022247229916895,
+        "q3": 3.6612977136058147
+      },
+      {
+        "label": "Coverage: Unspecified (46)",
+        "median": 1.9935400516795867,
+        "q1": 1.0929117710926208,
+        "q3": 3.0227272727272725
+      },
+      {
+        "label": "Income: High (601)",
+        "median": 3.287128712871287,
+        "q1": 2.5528455284552845,
+        "q3": 4.212389380530974
+      },
+      {
+        "label": "Income: Upper middle (154)",
+        "median": 3.3440860215053765,
+        "q1": 2.292475014697237,
+        "q3": 4.780722891566265
+      },
+      {
+        "label": "Income: Lower middle (20)",
+        "median": 1.738622344790361,
+        "q1": 0.6512195644259802,
+        "q3": 2.5670731707317076
+      },
+      {
+        "label": "Industry: Mining (469)",
+        "median": 4.904109589041096,
+        "q1": 2.717391304347826,
+        "q3": 9.72289156626506
+      },
+      {
+        "label": "Industry: Agriculture (659)",
+        "median": 3.3962264150943398,
+        "q1": 1.6248687010153788,
+        "q3": 6.673177083333334
+      },
+      {
+        "label": "Industry: Transport (714)",
+        "median": 2.647767691245952,
+        "q1": 1.789550132802125,
+        "q3": 3.518890977443609
+      },
+      {
+        "label": "Industry: Admin support (541)",
+        "median": 1.008849557522124,
+        "q1": 0.6344537815126051,
+        "q3": 1.5798722044728435
+      },
+      {
+        "label": "Industry: Manufacturing (746)",
+        "median": 0.9519480519480521,
+        "q1": 0.6867055084745763,
+        "q3": 1.336977773204363
+      }
+    ]
+  },
+  "Figure4": {
+    "source": "country_summary_isic4_construction.csv (n_years>=3)",
+    "n_countries": 63,
+    "median_min": 0.12395961396455327,
+    "median_max": 11.999188311688313
+  }
+}
