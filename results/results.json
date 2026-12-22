@@ -1,0 +1,771 @@
+{
+  "isic4_construction": {
+    "label": "ISIC-Rev.4 Construction vs Total",
+    "pairs": 788,
+    "countries_pairs": 79,
+    "year_min": 1998,
+    "year_max": 2025,
+    "ratio_valid": 777,
+    "countries_ratio_valid": 77,
+    "median_ratio": 3.2682926829268295,
+    "q1_ratio": 2.3749999999999996,
+    "q3_ratio": 4.258491398323776,
+    "mean_ratio": 3.7845463305524882,
+    "sd_ratio": 3.216679498086914,
+    "geom_mean_ratio_positive": 3.0552187090874066,
+    "share_ratio_gt1": 0.9382239382239382,
+    "share_ratio_lt1": 0.05791505791505792,
+    "share_ratio_eq0": 0.006435006435006435,
+    "n_ratio_gt10": 23,
+    "n_total_lt1": 87,
+    "n_total_zero": 11,
+    "n_industry_zero": 15,
+    "n_obs_unreliable": 0,
+    "same_source_all": true,
+    "same_note_indicator_all": true,
+    "missing_note_indicator": 44,
+    "coverage": {
+      "Reported": 698,
+      "Unspecified": 46,
+      "Compensated": 32,
+      "Other explicit": 1
+    },
+    "income_group": {
+      "High income": 601,
+      "Upper middle income": 154,
+      "Lower middle income": 20,
+      "Not classified": 2
+    },
+    "by_coverage": {
+      "Compensated": {
+        "n": 32,
+        "countries": 11,
+        "median": 3.00144096807579,
+        "q1": 2.4022247229916895,
+        "q3": 3.6612977136058147,
+        "share_gt1": 0.90625
+      },
+      "Other explicit": {
+        "n": 1,
+        "countries": 1,
+        "median": 1.0,
+        "q1": 1.0,
+        "q3": 1.0,
+        "share_gt1": 0.0
+      },
+      "Reported": {
+        "n": 698,
+        "countries": 65,
+        "median": 3.3364583333333337,
+        "q1": 2.4815325130308468,
+        "q3": 4.376175036182566,
+        "share_gt1": 0.9527220630372493
+      },
+      "Unspecified": {
+        "n": 46,
+        "countries": 13,
+        "median": 1.9935400516795867,
+        "q1": 1.0929117710926208,
+        "q3": 3.0227272727272725,
+        "share_gt1": 0.7608695652173914
+      }
+    },
+    "by_denominator": {
+      "Employees": {
+        "n": 26,
+        "countries": 8,
+        "median": 3.753373819163293,
+        "q1": 2.9425531914893615,
+        "q3": 6.678571428571429,
+        "share_gt1": 1.0
+      },
+      "Persons insured": {
+        "n": 9,
+        "countries": 3,
+        "median": 1.5743016759776538,
+        "q1": 1.4796049806784026,
+        "q3": 2.071813672633168,
+        "share_gt1": 0.8888888888888888
+      },
+      "Unspecified": {
+        "n": 721,
+        "countries": 74,
+        "median": 3.2714285714285714,
+        "q1": 2.4,
+        "q3": 4.25,
+        "share_gt1": 0.9403606102635229
+      },
+      "Workers employed": {
+        "n": 20,
+        "countries": 6,
+        "median": 2.9726094846090865,
+        "q1": 2.376811594202899,
+        "q3": 4.119767441860465,
+        "share_gt1": 0.8
+      },
+      "Workers exposed to risk": {
+        "n": 1,
+        "countries": 1,
+        "median": 2.4664981036662454,
+        "q1": 2.4664981036662454,
+        "q3": 2.4664981036662454,
+        "share_gt1": 1.0
+      }
+    },
+    "by_income_group": {
+      "High income": {
+        "n": 601,
+        "countries": 46,
+        "median": 3.287128712871287,
+        "q1": 2.5528455284552845,
+        "q3": 4.212389380530974,
+        "share_gt1": 0.9633943427620633
+      },
+      "Lower middle income": {
+        "n": 20,
+        "countries": 5,
+        "median": 1.738622344790361,
+        "q1": 0.6512195644259802,
+        "q3": 2.5670731707317076,
+        "share_gt1": 0.6
+      },
+      "Not classified": {
+        "n": 2,
+        "countries": 2,
+        "median": 3.3185840707964607,
+        "q1": 1.6592920353982303,
+        "q3": 4.977876106194691,
+        "share_gt1": 0.5
+      },
+      "Upper middle income": {
+        "n": 154,
+        "countries": 24,
+        "median": 3.3440860215053765,
+        "q1": 2.292475014697237,
+        "q3": 4.780722891566265,
+        "share_gt1": 0.8896103896103896
+      }
+    },
+    "by_period": {
+      "1998-2014": {
+        "n": 263,
+        "countries": 52,
+        "median": 3.1954022988505746,
+        "q1": 2.5792841444270014,
+        "q3": 3.857384823848238,
+        "share_gt1": 0.9657794676806084
+      },
+      "2015-2025": {
+        "n": 514,
+        "countries": 71,
+        "median": 3.320926260799679,
+        "q1": 2.3267040552200173,
+        "q3": 4.476798698813624,
+        "share_gt1": 0.9241245136186771
+      }
+    },
+    "by_commuting": {
+      "Excludes/not stated commuting": {
+        "n": 213,
+        "countries": 37,
+        "median": 3.119373776908023,
+        "q1": 2.3913043478260874,
+        "q3": 4.666666666666667,
+        "share_gt1": 0.863849765258216
+      },
+      "Includes commuting": {
+        "n": 234,
+        "countries": 20,
+        "median": 3.488497113232002,
+        "q1": 2.4489605480746515,
+        "q3": 4.467827307827308,
+        "share_gt1": 0.9914529914529915
+      },
+      "Unspecified": {
+        "n": 330,
+        "countries": 30,
+        "median": 3.2120685157812368,
+        "q1": 2.329234972677596,
+        "q3": 3.9839457225820865,
+        "share_gt1": 0.9484848484848485
+      }
+    },
+    "by_occupational_disease": {
+      "Includes occupational disease": {
+        "n": 77,
+        "countries": 13,
+        "median": 3.1203125,
+        "q1": 2.415909090909091,
+        "q3": 4.714285714285714,
+        "share_gt1": 0.987012987012987
+      },
+      "Not stated/other": {
+        "n": 700,
+        "countries": 70,
+        "median": 3.2691325673587315,
+        "q1": 2.3737355491329475,
+        "q3": 4.203097345132743,
+        "share_gt1": 0.9328571428571428
+      }
+    },
+    "sensitivity_excl_ratio_gt10": {
+      "n": 754,
+      "countries": 76,
+      "median": 3.2169905830494896,
+      "q1": 2.336084844893332,
+      "q3": 4.127179598953792,
+      "share_gt1": 0.9363395225464191
+    },
+    "sensitivity_excl_total_lt1": {
+      "n": 690,
+      "countries": 74,
+      "median": 3.238570150144178,
+      "q1": 2.3668145654834762,
+      "q3": 4.194655735857562,
+      "share_gt1": 0.9391304347826087
+    },
+    "sensitivity_excl_ratio_gt10_and_total_lt1": {
+      "n": 766,
+      "countries": 76,
+      "median": 3.244469026548673,
+      "q1": 2.3668145654834762,
+      "q3": 4.194655735857562,
+      "share_gt1": 0.9373368146214099
+    },
+    "sensitivity_excl_industry_zero": {
+      "n": 772,
+      "countries": 73,
+      "median": 3.2712698412698415,
+      "q1": 2.4099369085173503,
+      "q3": 4.265421362077413,
+      "share_gt1": 0.944300518134715
+    },
+    "sensitivity_only_reported": {
+      "n": 698,
+      "countries": 65,
+      "median": 3.3364583333333337,
+      "q1": 2.4815325130308468,
+      "q3": 4.376175036182566,
+      "share_gt1": 0.9527220630372493
+    },
+    "sensitivity_only_2015_2025": {
+      "n": 514,
+      "countries": 71,
+      "median": 3.320926260799679,
+      "q1": 2.3267040552200173,
+      "q3": 4.476798698813624,
+      "share_gt1": 0.9241245136186771
+    },
+    "sensitivity_same_note_all": {
+      "n": 777,
+      "countries": 77,
+      "median": 3.2682926829268295,
+      "q1": 2.3749999999999996,
+      "q3": 4.258491398323776,
+      "share_gt1": 0.9382239382239382
+    },
+    "country_summary": {
+      "n_countries": 77,
+      "country_median_range": [
+        0.0,
+        37.785714285714285
+      ],
+      "country_median_iqr": [
+        1.9213388424591238,
+        3.9683257918552033
+      ],
+      "top5_country_median": [
+        {
+          "ref_area.label": "Guatemala",
+          "median": 37.785714285714285,
+          "n_years": 1
+        },
+        {
+          "ref_area.label": "Sri Lanka",
+          "median": 11.999188311688313,
+          "n_years": 10
+        },
+        {
+          "ref_area.label": "Malta",
+          "median": 9.567123287671233,
+          "n_years": 15
+        },
+        {
+          "ref_area.label": "Iceland",
+          "median": 9.14542036910458,
+          "n_years": 6
+        },
+        {
+          "ref_area.label": "Israel",
+          "median": 8.103858377318772,
+          "n_years": 10
+        }
+      ],
+      "bottom5_country_median": [
+        {
+          "ref_area.label": "Mexico",
+          "median": 0.12395961396455327,
+          "n_years": 4
+        },
+        {
+          "ref_area.label": "Bahrain",
+          "median": 0.0,
+          "n_years": 1
+        },
+        {
+          "ref_area.label": "Guadeloupe",
+          "median": 0.0,
+          "n_years": 1
+        },
+        {
+          "ref_area.label": "Seychelles",
+          "median": 0.0,
+          "n_years": 1
+        },
+        {
+          "ref_area.label": "Saint Vincent and the Grenadines",
+          "median": 0.0,
+          "n_years": 1
+        }
+      ]
+    },
+    "country_summary_ge3years": {
+      "n_countries": 63,
+      "median_range": [
+        0.12395961396455327,
+        11.999188311688313
+      ],
+      "median_iqr": [
+        2.6628392259913998,
+        4.040361683645266
+      ],
+      "geo_mean_range": [
+        0.19825641835398358,
+        11.520147793139857
+      ],
+      "top5": [
+        {
+          "ref_area.label": "Sri Lanka",
+          "median": 11.999188311688313,
+          "n_years": 10
+        },
+        {
+          "ref_area.label": "Malta",
+          "median": 9.567123287671233,
+          "n_years": 15
+        },
+        {
+          "ref_area.label": "Iceland",
+          "median": 9.14542036910458,
+          "n_years": 6
+        },
+        {
+          "ref_area.label": "Israel",
+          "median": 8.103858377318772,
+          "n_years": 10
+        },
+        {
+          "ref_area.label": "Greece",
+          "median": 7.597612958226769,
+          "n_years": 16
+        }
+      ],
+      "bottom5": [
+        {
+          "ref_area.label": "Mexico",
+          "median": 0.12395961396455327,
+          "n_years": 4
+        },
+        {
+          "ref_area.label": "Turkmenistan",
+          "median": 0.2875175315568022,
+          "n_years": 5
+        },
+        {
+          "ref_area.label": "Oman",
+          "median": 0.5,
+          "n_years": 5
+        },
+        {
+          "ref_area.label": "Panama",
+          "median": 0.870083209928778,
+          "n_years": 14
+        },
+        {
+          "ref_area.label": "Uzbekistan",
+          "median": 1.3448275862068966,
+          "n_years": 5
+        }
+      ]
+    },
+    "cluster_bootstrap_ci": {
+      "method": "country-cluster bootstrap, 2000 resamples, seed 20261222",
+      "n_country_years": 777,
+      "n_countries": 77,
+      "median": 3.2682926829268295,
+      "median_ci_low": 3.025641025641026,
+      "median_ci_high": 3.5130578825884133,
+      "share_gt1": 0.9382239382239382,
+      "share_gt1_ci_low": 0.9029496536263885,
+      "share_gt1_ci_high": 0.965603020756395,
+      "bootstrap_median_min": 2.8596615191748818,
+      "bootstrap_median_max": 3.719715348536309
+    },
+    "sensitivity_excl_denominator_unspecified": {
+      "n": 56,
+      "countries": 18,
+      "median": 3.124168882978723,
+      "q1": 2.2951849017893178,
+      "q3": 4.387123745819398,
+      "share_gt1": 0.9107142857142857
+    },
+    "sensitivity_complete_seven_industries": {
+      "n": 343,
+      "countries": 57,
+      "median": 3.112,
+      "q1": 2.413249211356467,
+      "q3": 3.8064516129032255,
+      "share_gt1": 0.9329446064139941
+    },
+    "cluster_bootstrap_ci_by_group": {
+      "coverage": {
+        "Compensated": {
+          "n": 32,
+          "countries": 11,
+          "median": 3.00144096807579,
+          "ci_low": 1.5141700404858298,
+          "ci_high": 7.9817315329626695
+        },
+        "Reported": {
+          "n": 698,
+          "countries": 65,
+          "median": 3.3364583333333337,
+          "ci_low": 3.068600400240668,
+          "ci_high": 3.6055263800683925
+        },
+        "Unspecified": {
+          "n": 46,
+          "countries": 13,
+          "median": 1.9935400516795867,
+          "ci_low": 1.0,
+          "ci_high": 2.9767441860465116
+        }
+      },
+      "income_group": {
+        "High income": {
+          "n": 601,
+          "countries": 46,
+          "median": 3.287128712871287,
+          "ci_low": 3.0,
+          "ci_high": 3.5594264705882352
+        },
+        "Lower middle income": {
+          "n": 20,
+          "countries": 5,
+          "median": 1.738622344790361,
+          "ci_low": 0.584470094438615,
+          "ci_high": 2.3333333333333335
+        },
+        "Upper middle income": {
+          "n": 154,
+          "countries": 24,
+          "median": 3.3440860215053765,
+          "ci_low": 2.478723404255319,
+          "ci_high": 4.129032258064516
+        }
+      }
+    }
+  },
+  "anomaly_flags": {
+    "flag_total_zero": 11,
+    "flag_industry_zero": 5,
+    "flag_total_lt1": 87,
+    "flag_ratio_gt10": 23,
+    "flag_extreme_low_total": 11,
+    "flag_obs_unreliable": 0,
+    "flag_industry_lt_total": 45
+  },
+  "anomaly_top10": [
+    {
+      "ref_area.label": "Sri Lanka",
+      "time": 2019,
+      "rate_total": 0.98,
+      "rate_industry": 41.73,
+      "ratio": 42.58163265306122,
+      "coverage": "Reported",
+      "income_group": "Upper middle income"
+    },
+    {
+      "ref_area.label": "Guatemala",
+      "time": 2022,
+      "rate_total": 0.14,
+      "rate_industry": 5.29,
+      "ratio": 37.785714285714285,
+      "coverage": "Reported",
+      "income_group": "Upper middle income"
+    },
+    {
+      "ref_area.label": "Sri Lanka",
+      "time": 2021,
+      "rate_total": 0.76,
+      "rate_industry": 20.87,
+      "ratio": 27.460526315789476,
+      "coverage": "Reported",
+      "income_group": "Upper middle income"
+    },
+    {
+      "ref_area.label": "Sri Lanka",
+      "time": 2020,
+      "rate_total": 0.8,
+      "rate_industry": 21.8,
+      "ratio": 27.25,
+      "coverage": "Reported",
+      "income_group": "Upper middle income"
+    },
+    {
+      "ref_area.label": "Sri Lanka",
+      "time": 2023,
+      "rate_total": 0.61,
+      "rate_industry": 13.04,
+      "ratio": 21.37704918032787,
+      "coverage": "Reported",
+      "income_group": "Upper middle income"
+    },
+    {
+      "ref_area.label": "Sri Lanka",
+      "time": 2022,
+      "rate_total": 0.7,
+      "rate_industry": 12.4,
+      "ratio": 17.714285714285715,
+      "coverage": "Reported",
+      "income_group": "Upper middle income"
+    },
+    {
+      "ref_area.label": "Malta",
+      "time": 2021,
+      "rate_total": 3.34,
+      "rate_industry": 56.85,
+      "ratio": 17.020958083832337,
+      "coverage": "Reported",
+      "income_group": "High income"
+    },
+    {
+      "ref_area.label": "Egypt",
+      "time": 2024,
+      "rate_total": 2.2,
+      "rate_industry": 37.1,
+      "ratio": 16.863636363636363,
+      "coverage": "Reported",
+      "income_group": "Lower middle income"
+    },
+    {
+      "ref_area.label": "Malta",
+      "time": 2018,
+      "rate_total": 1.68,
+      "rate_industry": 26.31,
+      "ratio": 15.660714285714285,
+      "coverage": "Reported",
+      "income_group": "High income"
+    },
+    {
+      "ref_area.label": "Malta",
+      "time": 2019,
+      "rate_total": 1.18,
+      "rate_industry": 17.47,
+      "ratio": 14.805084745762711,
+      "coverage": "Reported",
+      "income_group": "High income"
+    }
+  ],
+  "other_industries_isic4": {
+    "A. Agriculture; forestry and fishing": {
+      "pairs": 670,
+      "countries": 72,
+      "ratio_valid": 659,
+      "countries_valid": 70,
+      "median": 3.3962264150943398,
+      "q1": 1.6248687010153788,
+      "q3": 6.673177083333334,
+      "share_gt1": 0.8254931714719271
+    },
+    "B. Mining and quarrying": {
+      "pairs": 480,
+      "countries": 71,
+      "ratio_valid": 469,
+      "countries_valid": 69,
+      "median": 4.904109589041096,
+      "q1": 2.717391304347826,
+      "q3": 9.72289156626506,
+      "share_gt1": 0.9232409381663113
+    },
+    "C. Manufacturing": {
+      "pairs": 757,
+      "countries": 77,
+      "ratio_valid": 746,
+      "countries_valid": 75,
+      "median": 0.9519480519480521,
+      "q1": 0.6867055084745763,
+      "q3": 1.336977773204363,
+      "share_gt1": 0.43967828418230565
+    },
+    "F. Construction": {
+      "pairs": 788,
+      "countries": 79,
+      "ratio_valid": 777,
+      "countries_valid": 77,
+      "median": 3.2682926829268295,
+      "q1": 2.3749999999999996,
+      "q3": 4.258491398323776,
+      "share_gt1": 0.9382239382239382
+    },
+    "H. Transportation and storage": {
+      "pairs": 725,
+      "countries": 73,
+      "ratio_valid": 714,
+      "countries_valid": 71,
+      "median": 2.647767691245952,
+      "q1": 1.789550132802125,
+      "q3": 3.518890977443609,
+      "share_gt1": 0.8893557422969187
+    },
+    "N. Administrative and support service activities": {
+      "pairs": 543,
+      "countries": 65,
+      "ratio_valid": 541,
+      "countries_valid": 63,
+      "median": 1.008849557522124,
+      "q1": 0.6344537815126051,
+      "q3": 1.5798722044728435,
+      "share_gt1": 0.5064695009242144
+    }
+  },
+  "aggregate_construction": {
+    "label": "Aggregate Construction vs Total",
+    "pairs": 1883,
+    "countries_pairs": 94,
+    "year_min": 1969,
+    "year_max": 2025,
+    "ratio_valid": 1877,
+    "countries_ratio_valid": 93,
+    "median_ratio": 2.888888888888889,
+    "q1_ratio": 2.0394736842105265,
+    "q3_ratio": 3.818181818181818,
+    "mean_ratio": 3.423272894853751,
+    "sd_ratio": 3.7278313385084223,
+    "geom_mean_ratio_positive": 2.75123281444574,
+    "share_ratio_gt1": 0.9488545551411828,
+    "share_ratio_lt1": 0.04421949920085243,
+    "share_ratio_eq0": 0.0,
+    "n_ratio_gt10": 43,
+    "n_total_lt1": 108,
+    "n_total_zero": 6,
+    "n_industry_zero": 6,
+    "n_obs_unreliable": 0,
+    "same_source_all": true,
+    "same_note_indicator_all": true,
+    "missing_note_indicator": 81,
+    "coverage": {
+      "Reported": 1418,
+      "Compensated": 369,
+      "Unspecified": 87,
+      "Other explicit": 3
+    },
+    "income_group": {
+      "High income": 1341,
+      "Upper middle income": 323,
+      "Lower middle income": 135,
+      "Not classified": 61,
+      "Low income": 17
+    },
+    "by_coverage": {
+      "Compensated": {
+        "n": 369,
+        "countries": 30,
+        "median": 2.727272727272727,
+        "q1": 2.0,
+        "q3": 3.4827586206896552,
+        "share_gt1": 0.943089430894309
+      },
+      "Other explicit": {
+        "n": 3,
+        "countries": 2,
+        "median": 2.510204081632653,
+        "q1": 1.7551020408163265,
+        "q3": 3.80813234384663,
+        "share_gt1": 0.6666666666666666
+      },
+      "Reported": {
+        "n": 1418,
+        "countries": 75,
+        "median": 2.972833723653396,
+        "q1": 2.1031208300740807,
+        "q3": 3.970446832579185,
+        "share_gt1": 0.9527503526093088
+      },
+      "Unspecified": {
+        "n": 87,
+        "countries": 22,
+        "median": 2.5,
+        "q1": 1.5308901232895273,
+        "q3": 3.334917617237009,
+        "share_gt1": 0.9195402298850575
+      }
+    },
+    "by_income_group": {
+      "High income": {
+        "n": 1341,
+        "countries": 49,
+        "median": 3.015228426395939,
+        "q1": 2.290909090909091,
+        "q3": 3.9,
+        "share_gt1": 0.9724086502609992
+      },
+      "Low income": {
+        "n": 17,
+        "countries": 1,
+        "median": 2.10091743119266,
+        "q1": 1.7373540856031129,
+        "q3": 2.9714285714285715,
+        "share_gt1": 0.8823529411764706
+      },
+      "Lower middle income": {
+        "n": 135,
+        "countries": 10,
+        "median": 1.9182156133828998,
+        "q1": 1.2857142857142856,
+        "q3": 2.683721129290444,
+        "share_gt1": 0.8222222222222222
+      },
+      "Not classified": {
+        "n": 61,
+        "countries": 6,
+        "median": 2.2210526315789476,
+        "q1": 1.3125,
+        "q3": 3.2579365079365084,
+        "share_gt1": 0.9180327868852459
+      },
+      "Upper middle income": {
+        "n": 323,
+        "countries": 27,
+        "median": 2.6,
+        "q1": 1.8585714285714285,
+        "q3": 3.895994391060481,
+        "share_gt1": 0.913312693498452
+      }
+    }
+  },
+  "meta": {
+    "source_file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\cluster\\paper-radar\\_cache\\INJ_FATL_ECO_RT_A.csv",
+    "rows_nonnull_obs": 37557,
+    "countries_total": 135,
+    "year_min": 1969,
+    "year_max": 2025,
+    "wb_income_source": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-ILOSTAT行业\\_cache\\wb_country.json",
+    "wb_downloaded": "2026-12-22",
+    "unmatched_income_countries": [
+      "French Guiana",
+      "Guadeloupe",
+      "Réunion"
+    ]
+  }
+}
